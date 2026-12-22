@@ -25,9 +25,13 @@ Most of what's below was built from scratch on purpose. A database engine withou
 
 ## Currently
 
-**AI Intern · Infineon Technologies** — Bengaluru, India · Mar 2026 – Present
+**AI & Automation Engineer · Schneider Electric (R&D)** · Bengaluru, India · Oct 2026 – Present
 
-Building an LLM system that converts multimodal input (text, sketches, diagrams) into executable **BPMN 2.0** workflow models, deployed on a Red Hat OpenShift–based enterprise hybrid cloud.
+Building LLM and RAG tools that answer engineers' questions from internal documentation, and automating the testing team's work end to end with Robot Framework.
+
+**Before that: AI Engineer Intern · Infineon Technologies** · Mar 2026 – Sep 2026
+
+Built an LLM system that turns a written description or a whiteboard photo into a **BPMN** process diagram, deployed on Red Hat OpenShift. 1,500+ people across 25+ teams were using it within four months.
 
 <br>
 
@@ -67,6 +71,7 @@ Building an LLM system that converts multimodal input (text, sketches, diagrams)
 
 - **B.Tech, Computer Science (Data Science)** · Christ University, Bengaluru · CGPA 8.9/10
 - **1st place, ICE Tech 2025** — national hackathon
+- **3rd place, TECH X CSE Quiz**
 - **Department Head, CSE Student Body** — led initiatives for 400+ students · **Student Council Head**
 - **Research Intern, DRDO** — algorithms and test automation for aero-engine control systems
 

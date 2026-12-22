@@ -28,7 +28,7 @@ LEDE = "I build production LLM systems."
 SUB1 = "Multimodal input in, executable BPMN 2.0 out."
 SUB2 = "Springer-published in deep learning. Ex-DRDO."
 META = [
-    ("NOW", "AI Intern · Infineon Technologies"),
+    ("NOW", "AI & Automation Engineer · Schneider Electric"),
     ("BASE", "Bengaluru, India"),
     ("EDU", "B.Tech CSE (Data Science) · Christ University"),
 ]
